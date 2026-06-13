@@ -1,0 +1,285 @@
+/* Moody, High-Contrast Cyber Dark Palette */
+:root {
+    --bg-darker: #08090c;
+    --bg-panel: #0f111a;
+    --border-color: #1e2233;
+    
+    --accent-orange: #f07178;
+    --accent-blue: #82aaff;
+    --accent-green: #c3e88d;
+    
+    --text-primary: #a6accd;
+    --text-muted: #515772;
+    --font-mono: 'Consolas', 'Courier New', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-darker);
+}
+
+body {
+    background-color: var(--bg-darker);
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Subtly moody background overlay */
+.scanlines {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0) 50%, 
+        rgba(0, 0, 0, 0.15) 50%
+    );
+    background-size: 100% 4px;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background-color: var(--bg-panel);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.brand {
+    color: var(--accent-orange);
+    font-weight: bold;
+}
+
+nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--accent-blue);
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+section {
+    margin-bottom: 5rem;
+}
+
+.section-title {
+    font-size: 1.1rem;
+    color: var(--accent-blue);
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    padding: 2rem;
+    border-radius: 4px;
+}
+
+/* Terminal View Hero */
+.terminal-panel {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.terminal-top {
+    background-color: #141622;
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.panel-title {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.terminal-view {
+    padding: 2.5rem 2rem;
+}
+
+.terminal-view h1 {
+    font-size: 1.6rem;
+    color: var(--accent-green);
+    font-weight: normal;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    color: var(--text-primary);
+    opacity: 0.8;
+}
+
+/* Specifications Architecture */
+.sub-title {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px dashed var(--border-color);
+    padding-bottom: 0.25rem;
+}
+
+.spec-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.spec-item {
+    display: flex;
+}
+
+.spec-label {
+    width: 150px;
+    color: var(--text-muted);
+}
+
+.spec-value {
+    color: var(--text-primary);
+}
+
+/* Project Modular Containers */
+.project-card {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--border-color);
+    padding: 2rem;
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    transition: border-left-color 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+    border-left-color: var(--accent-orange);
+    transform: translateX(4px);
+}
+
+.project-header {
+    margin-bottom: 1rem;
+}
+
+.project-type {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.project-card h3 {
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+
+.project-card p {
+    color: var(--text-primary);
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+}
+
+.project-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.tech-tag {
+    background-color: #141622;
+    border: 1px solid var(--border-color);
+    padding: 0.2rem 0.6rem;
+    font-size: 0.8rem;
+    color: var(--accent-blue);
+    border-radius: 3px;
+}
+
+.project-link {
+    color: var(--accent-green);
+    text-decoration: none;
+    margin-left: auto;
+    font-weight: bold;
+}
+
+/* Contact / Action Area */
+.contact-center {
+    text-align: center;
+}
+
+.link-group {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.action-btn {
+    background-color: #141622;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.6rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.action-btn:hover {
+    border-color: var(--accent-orange);
+    color: var(--accent-orange);
+}
+
+/* Footer & AI Disclaimers */
+footer {
+    background-color: var(--bg-panel);
+    border-top: 1px solid var(--border-color);
+    padding: 1.5rem 2rem;
+}
+
+.footer-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.ai-disclaimer {
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+    .project-footer {
+        flex-wrap: wrap;
+    }
+    .project-link {
+        margin-left: 0;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+}
